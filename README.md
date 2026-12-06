@@ -99,3 +99,7 @@ Projeyi kapalı kapılar ardında değil, şeffaf bir üretim süreciyle inşa e
 ```
 
 ---
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
